@@ -8,12 +8,12 @@ let num = Math.floor(Math.random() * 5) + 1;
 if (num === 1){
     console.log (`
     ${greeting[Math.floor(Math.random() * greeting.length)]}, User!
-    You're daily task is: ${action[Math.floor(Math.random() * action.length)]} ${num} ${object[Math.floor(Math.random() * object.length)]}.
+    Your daily task is: ${action[Math.floor(Math.random() * action.length)]} ${num} ${object[Math.floor(Math.random() * object.length)]}.
     ${bye[Math.floor(Math.random() * bye.length)]}`)
 } else {
     console.log (`
     ${greeting[Math.floor(Math.random() * greeting.length)]}, User!
-    You're daily task is: ${action[Math.floor(Math.random() * action.length)]} ${num} ${object[Math.floor(Math.random() * object.length)]}s.
+    Your daily task is: ${action[Math.floor(Math.random() * action.length)]} ${num} ${object[Math.floor(Math.random() * object.length)]}s.
     ${bye[Math.floor(Math.random() * bye.length)]}
 `)
 }
