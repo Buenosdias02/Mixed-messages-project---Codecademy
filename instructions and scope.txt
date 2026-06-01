@@ -1,0 +1,11 @@
+topic: Daily task generator
+It will print the following messages:
+
+***
+[greeting] User!
+Your daily task is: [action] [number] [object]
+[motivation message (e.g., best of luck)]
+***
+
+
+All items inside the [] will be randomised
